@@ -1,0 +1,7 @@
+{
+  "compileTargets": [
+    "dart2js"
+  ],
+  "dartDeadCodeElimination": true,
+  "enableAsserts": false
+}
